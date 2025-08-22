@@ -1,0 +1,6 @@
+==================== Favourite Commands ====================
+
+1) ls		- List files and directories
+2) pwd		- Print current working directory
+3) cat		- Read/concatenate files
+4) nano		- Compress files into a zip archive 

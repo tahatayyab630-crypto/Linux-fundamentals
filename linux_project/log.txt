@@ -1,0 +1,7 @@
+==================== Logbook ====================
+
+pwd
+whoami
+date
+uname
+uname -r
